@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "sounds",
+  "name": "Sounds",
+  "stages": [
+    {
+      "id": "sound",
+      "name": "Sound",
+      "goal": "Make every take and layer of the sound.",
+      "done": "It sounds right in the game and every take differs."
+    }
+  ],
+  "validations": [],
+  "tools": [],
+  "approval": {
+    "by": [
+      "agent",
+      "person"
+    ],
+    "open_results": "block"
+  }
+}
