@@ -1,15 +1,27 @@
 {
-  "format": 1,
+  "format": 2,
   "id": "sounds",
   "name": "Sounds",
+  "types": [
+    {
+      "id": "sound",
+      "name": "Sound",
+      "about": "One sound effect or piece of music.",
+      "stages": [
+        "sound"
+      ]
+    }
+  ],
   "stages": [
     {
       "id": "sound",
       "name": "Sound",
-      "goal": "Make every take and layer of the sound.",
-      "done": "It sounds right in the game and every take differs."
+      "goal": "Make one sound for the game.",
+      "done": "The sound fits its use in the game.",
+      "holds": "one"
     }
   ],
+  "tags": [],
   "validations": [],
   "tools": [],
   "approval": {
