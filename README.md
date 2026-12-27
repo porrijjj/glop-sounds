@@ -1,6 +1,6 @@
 # glop-sounds
 
-A [glop](https://github.com/porrijjj/glop) extension and skill for making and changing game sounds.
+A [glop](https://github.com/porrijjj/glop) extension for making and changing game sounds.
 
 **Not ready to use yet.** The instructions, tools and validation are still to come.
 
@@ -16,7 +16,6 @@ To update an installed copy, run the same command with `--replace` at the end. T
 
 ## What's inside
 
-- `SKILL.md` is where the agent starts.
 - `extension.json` says what the extension adds to glop.
 
 ## License
