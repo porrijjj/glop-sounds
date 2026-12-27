@@ -1,15 +1,17 @@
 {
-  "format": 3,
+  "format": 1,
   "id": "sounds",
   "name": "Sounds",
-  "types": [
+  "version": "0.0.0",
+  "about": "Make, change or review what belongs to Sounds.",
+  "needs": [{ "id": "glopper", "version": "0.0.0" }],
+  "asset_types": [
     {
       "id": "sound",
       "name": "Sound",
       "about": "One sound effect or piece of music.",
-      "stages": [
-        "sound"
-      ]
+      "stages": ["sound"],
+      "approval": { "by": ["agent", "person"], "open_results": "block" }
     }
   ],
   "stages": [
@@ -23,12 +25,5 @@
   ],
   "tags": [],
   "validations": [],
-  "tools": [],
-  "approval": {
-    "by": [
-      "agent",
-      "person"
-    ],
-    "open_results": "block"
-  }
+  "tools": []
 }

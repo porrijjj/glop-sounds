@@ -1,20 +1,22 @@
 # glop-sounds
 
-A skill for making and changing game sounds.
+A [glopper](https://github.com/porrijjj/glop) extension for making and changing game sounds.
 
 **Not ready to use yet.** The instructions, tools and validation are still to come.
 
 ## Install
 
-Download `glop-sounds.zip` from [Releases](https://github.com/porrijjj/glop-sounds/releases) and unpack it into your agent's skills folder. For Claude Code that is `~/.claude/skills`. There is no release yet.
+Install [glopper](https://github.com/porrijjj/glop), download `glop-sounds.zip` from [Releases](https://github.com/porrijjj/glop-sounds/releases) and run:
 
-GitHub's source archives leave out [glop](https://github.com/porrijjj/glop), which the skill needs. To work from source, clone this repository with `--recurse-submodules`.
+~~~sh
+glopper install glop-sounds.zip
+~~~
+
+To update an installed copy, run the same command with `--replace` at the end. There is no release yet.
 
 ## What's inside
 
-- `SKILL.md` is where the agent starts.
-- `area.json` lists the stages and tools.
-- `core/` is glop, pinned to an exact version.
+- `extension.json` says what the extension adds to glopper.
 
 ## License
 
